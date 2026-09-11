@@ -24,7 +24,7 @@
     "fastify-plugin": "^5.1.0",
     "ky": "^2.0.2",
     "postgres": "^3.4.8",
-    "sharp": "^0.35.2",
+    "sharp": "^0.35.4",
     "typebox": "~1.2.19"
   },
   "devDependencies": {
